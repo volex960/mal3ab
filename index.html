@@ -534,22 +534,22 @@ header.site nav.main .ic{width:16px!important;height:16px!important}
 
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#c8102e">
-<script>/* MKFEED_JSONP: blogger feeds have no CORS, use JSONP on the GitHub Pages origin */
+<script>/* MKFEED_JSONP */
 (function(){
  if(location.hostname.indexOf('github.io')<0)return;
  var orig=window.fetch, B='https://mal3ab-alkora.blogspot.com';
  window.fetch=function(u,o){
   try{
    var url=(typeof u==='string')?u:((u&&u.url)||'');
-   if(url.indexOf('/feeds/')===0||url.indexOf(B+'/feeds/')===0){
-    var abs=url.indexOf('http')===0?url:(B+url);
+   if(url.indexOf('/feeds/posts')>=0){
+    var abs=url.indexOf('http')===0?url:(url.charAt(0)==='/'?B+url:B+'/'+url);
     abs=abs.replace('alt=json','alt=json-in-script');
     return new Promise(function(res,rej){
      var cb='__mkcb'+(Math.floor(Math.random()*1e7));
      var s=document.createElement('script');
      function clean(){try{delete window[cb];}catch(e){window[cb]=null;} if(s.parentNode)s.parentNode.removeChild(s);}
      window[cb]=function(d){clean();res(new Response(JSON.stringify(d),{status:200,headers:{'Content-Type':'application/json'}}));};
-     s.src=abs+'&callback='+cb;
+     s.src=abs+(abs.indexOf('?')>=0?'&':'?')+'callback='+cb;
      s.onerror=function(){clean();rej(new Error('feed failed'));};
      document.head.appendChild(s);
      setTimeout(function(){if(window[cb]){clean();rej(new Error('timeout'));}},12000);
