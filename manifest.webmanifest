@@ -1,0 +1,42 @@
+{
+  "name": "ملعب الكورة",
+  "short_name": "ملعب الكورة",
+  "description": "أخبار كرة القدم العربية والعالمية، مواعيد ونتائج المباريات",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "https://mal3ab-alkora.blogspot.com/",
+  "start_url": "https://mal3ab-alkora.blogspot.com/?src=pwa",
+  "scope": "https://mal3ab-alkora.blogspot.com/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "background_color": "#0b1220",
+  "theme_color": "#c8102e",
+  "categories": [
+    "sports",
+    "news"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
