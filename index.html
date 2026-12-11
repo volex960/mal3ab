@@ -2184,5 +2184,23 @@ if(document.readyState!=="loading")boot();else document.addEventListener("DOMCon
 
 
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js",{scope:"./"}).catch(function(){})}</script>
-</body>
+<script>/* MKPWA_BTN */
+(function(){
+ if(document.getElementById('mkpwa_btn'))return;
+ var d=null;
+ function css(){var s=document.createElement('style');s.textContent=
+ '.mkpwa-btn{position:fixed;left:14px;bottom:14px;z-index:99980;display:none;align-items:center;gap:8px;background:#c8102e;color:#fff;border:0;border-radius:999px;padding:11px 16px;font:inherit;font-weight:800;font-size:13.5px;box-shadow:0 8px 24px rgba(0,0,0,.28);cursor:pointer}.mkpwa-btn.on{display:inline-flex}';
+ document.head.appendChild(s);}
+ function boot(){
+  css();
+  var b=document.createElement('button');
+  b.id='mkpwa_btn';b.className='mkpwa-btn';b.type='button';
+  b.innerHTML='<span style="font-size:16px">\u2b07</span> تثبيت التطبيق';
+  b.onclick=function(){if(d){d.prompt();d.userChoice.then(function(){d=null;b.classList.remove('on');});}};
+  document.body.appendChild(b);
+  window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();d=e;b.classList.add('on');window.__MK_INSTALLABLE=1;});
+  window.addEventListener('appinstalled',function(){b.classList.remove('on');});
+ }
+ if(document.readyState!=='loading')boot();else document.addEventListener('DOMContentLoaded',boot);
+})();</script></body>
 </html>
