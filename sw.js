@@ -1,5 +1,5 @@
 /* ملعب الكورة — service worker (PWA shell) */
-var V = 'mk-v1';
+var V = 'mk-v2';
 var SHELL = [
   '/',
   '/?src=pwa'
@@ -42,6 +42,12 @@ self.addEventListener('fetch', function (e) {
         });
       })
     );
+    return;
+  }
+
+  // manifest: network first so updates land
+  if (url.pathname.indexOf('manifest') >= 0) {
+    e.respondWith(fetch(req).catch(function(){ return caches.match(req); }));
     return;
   }
 
