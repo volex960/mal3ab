@@ -4,9 +4,9 @@
   "description": "أخبار كرة القدم العربية والعالمية، مواعيد ونتائج المباريات",
   "lang": "ar",
   "dir": "rtl",
-  "id": "https://mal3ab-alkora.blogspot.com/",
-  "start_url": "https://mal3ab-alkora.blogspot.com/?src=pwa",
-  "scope": "https://mal3ab-alkora.blogspot.com/",
+  "id": "https://volex960.github.io/mal3ab/",
+  "start_url": "https://volex960.github.io/mal3ab/",
+  "scope": "https://volex960.github.io/mal3ab/",
   "display": "standalone",
   "display_override": [
     "standalone",
