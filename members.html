@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ملعب الكورة | الأخبار والأعضاء</title>
+<meta name="description" content="أخبار ملعب الكورة ومقالات الأعضاء في مكان واحد، مع التسجيل ولوحة الكاتب والإدارة.">
+<style>
+:root{color-scheme:light dark;--bg:#f4f6fa;--paper:#fff;--ink:#111b2b;--muted:#47566c;--line:#d9e1ec;--red:#b20d2d;--shadow:0 12px 28px #192a4110}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,Arial,sans-serif}a{color:var(--red)}a:hover{text-decoration:underline}header{background:#920d2b;color:white}header .wrap{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap;padding-block:15px}header a{color:white;text-decoration:none}nav{display:flex;align-items:center;flex-wrap:wrap;gap:7px 13px}nav a{padding:4px 1px}nav a[aria-current]{border-bottom:2px solid #fff}header strong{font-size:22px;white-space:nowrap}.wrap{width:min(1110px,100% - 32px);margin:auto}main{padding-block:27px 44px;min-height:70vh}h1,h2,h3{line-height:1.35;margin:0 0 12px}h1{font-size:clamp(25px,5vw,36px)}h2{font-size:21px}h3{font-size:18px}p{margin:0 0 14px}small,.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(285px,100%),1fr));gap:16px}.panel,.card{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:13px}.panel{padding:clamp(16px,3vw,25px);max-width:800px;margin-bottom:15px}.card{overflow:hidden;display:flex;flex-direction:column}.card img{width:100%;aspect-ratio:16/8;object-fit:cover;display:block}.inner{padding:15px}.meta{font-size:14px;color:var(--muted);margin:0 0 8px}.tag{font-size:13px;font-weight:650;padding:2px 8px;border:1px solid var(--line);border-radius:999px;display:inline-block;margin-inline-end:6px}.intro{margin-bottom:18px}.tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.btn,button{font:inherit;cursor:pointer;font-weight:650;line-height:1.45;background:var(--red);border:1px solid var(--red);color:#fff;padding:8px 13px;border-radius:7px;text-decoration:none;white-space:normal}.btn.alt,button.alt{background:var(--paper);color:var(--ink);border-color:var(--line)}button[disabled]{opacity:.55;cursor:wait}header button{background:#63091e;border-color:#d77a8e}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #1683bc;outline-offset:2px}form{display:grid;gap:10px}label{display:grid;gap:4px;font-weight:600}input,textarea,select{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:8px 10px}textarea{min-height:170px;resize:vertical}.note{padding:9px 12px;border-radius:7px;margin:8px 0 12px;background:#17663b16;color:var(--ink);border-inline-start:3px solid #17824b}.note.error{background:#c1274116;border-color:#b92743}.note:empty{display:none}.item{border-top:1px solid var(--line);padding-block:12px}.item:first-child{border-top:0}.item h3{margin-bottom:5px}.story{max-width:825px}.story .cover{display:block;width:100%;max-height:400px;object-fit:cover;border-radius:9px;margin:10px 0 17px}.body p{white-space:pre-wrap;overflow-wrap:anywhere}.body{font-size:18px;line-height:1.9}footer{padding:18px 0;border-top:1px solid var(--line);color:var(--muted)}@media(prefers-color-scheme:dark){:root{--bg:#0f1725;--paper:#182435;--ink:#edf3fa;--muted:#b7c4d7;--line:#3e5069;--red:#ac1839}main a,footer a{color:#ffa2b3}.btn{color:#fff}}
+</style></head><body>
+<header><div class="wrap"><strong><a href="#/">⚽ ملعب الكورة</a></strong><nav id="nav" aria-label="القائمة"><a href="#/">الأخبار</a></nav></div></header>
+<main class="wrap" id="main" aria-busy="true"><h1>جارٍ التحميل…</h1></main><footer><div class="wrap">ملعب الكورة • <a href="https://mal3ab-alkora.blogspot.com/">المدونة الأصلية</a> · <a href="./privacy.html">الخصوصية</a></div></footer>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+'use strict';
+const cfg={apiKey:'AIzaSyA7pkpqMCpBm6UVXw85Px0MyE0qfxozzUg',authDomain:'mal3ab-alkora.firebaseapp.com',projectId:'mal3ab-alkora',storageBucket:'mal3ab-alkora.firebasestorage.app',messagingSenderId:'454018426808',appId:'1:454018426808:web:fada150a7bd5d9c750514d'};
+const $=id=>document.getElementById(id), page=$('main'), nav=$('nav');
+const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const href=s=>{try {const u=new URL(s);return u.protocol==='https:'?u.href:'';}catch{return '';}};
+const roleNames={admin:'أدمن',editor:'محرر',writer:'كاتب'}, states={active:'نشط',pending:'مستني الموافقة',suspended:'موقوف',published:'منشور',rejected:'مرفوض',draft:'مسودة'};
+const cats=['كرة قدم','كرة سلة','تنس','أخبار','انتقالات','تحليل'];
+const time=x=>{try{return x?.toMillis?.()||new Date(x||0).getTime()||0;}catch{return 0;}};
+const date=x=>time(x)?new Intl.DateTimeFormat('ar-EG',{dateStyle:'medium',timeZone:'Africa/Cairo'}).format(time(x)):'';
+const msg=(text,bad=false,id='note')=>{const n=$(id);if(n){n.className='note'+(bad?' error':'');n.textContent=text;}};
+const fail=e=>{switch(e?.code){case 'auth/invalid-credential':case 'auth/wrong-password':case 'auth/user-not-found': return 'البريد أو كلمة المرور غير صحيحة.';case 'auth/email-already-in-use':return 'تعذّر التسجيل بالبريد ده. جرّب تسجيل الدخول أو استعادة كلمة المرور.';case 'auth/account-exists-with-different-credential':return 'سجّل بالطريقة اللي استخدمتها أول مرة لهذا الحساب.';case 'auth/too-many-requests': return 'فيه طلبات كتير. استنى شوية وجرّب تاني.';case 'auth/popup-blocked':return 'المتصفح منع نافذة تسجيل الدخول. اسمح بالنوافذ المنبثقة أو افتح الرابط في Chrome.';case 'auth/popup-closed-by-user':return 'نافذة تسجيل الدخول اتقفلت قبل ما يكتمل الدخول.';case 'auth/network-request-failed':case 'unavailable':return 'الاتصال بالخدمة اتقطع. جرّب تاني بعد التأكد من الإنترنت.';case 'permission-denied':return 'الحساب الحالي ما عندوش صلاحية للعملية دي.';case 'auth/invalid-email':return 'اكتب بريد إلكتروني صحيح.';default:return 'العملية ما اكتملتش. جرّب تاني بعد شوية.';}};
+const button=(label,extra='')=>`<button type="button" ${extra}>${escape(label)}</button>`;
+const link=(hash,label,cl='')=>`<a ${cl?'class="'+cl+'"':''} href="#/${escape(hash)}">${escape(label)}</a>`;
+const view=(html)=>{page.innerHTML=html;page.setAttribute('aria-busy','false');};
+const loading=()=>{page.setAttribute('aria-busy','true');page.innerHTML='<div class="panel" role="status">جارٍ التحميل…</div>';};
+const panel=(title,content)=>`<section class="panel"><h1>${escape(title)}</h1>${content}</section>`;
+const note='<div id="note" class="note" role="status" aria-live="polite"></div>';
+const articleCollection='articles', memberCollection='members';
+let auth,db,user=null,member=null,authKnown=false,memberState='loading',generation=0,screen=0,returnTo='',adminTab='pending';
+const authRoute=()=>{const value=location.hash.slice(2);const [path,id]=value.split('/');return{path:path||'',id:id&&/^[A-Za-z0-9_-]{1,220}$/.test(id)?id:''};};
+const approved=()=>member?.status==='active';
+const admin=()=>approved()&&['admin','editor'].includes(member?.role);
+const isOwnerAdmin=()=>approved()&&member?.role==='admin';
+const on=(id,event,f)=>{const el=$(id);if(el)el.addEventListener(event,f);};
+const setRoute=path=>{location.hash='#/'+path;};
+const apiName=()=>user?.displayName||member?.name||user?.email?.split('@')[0]||'';
+const timestamp=()=>firebase.firestore.FieldValue.serverTimestamp();
+const snapshotRows=s=>s.docs.map(d=>({...d.data(),id:d.id}));
+const recent=(a,b)=>time(b.publishedAt||b.createdAt)-time(a.publishedAt||a.createdAt);
+const withButton=async(el,job)=>{if(el.disabled)return;el.disabled=true;try{await job();}catch(e){msg(fail(e),true);}finally{el.disabled=false;}};
+const updateNav=()=>{
+ const path=authRoute().path;
+ const options=[['','الأخبار'],...(user?[['account','حسابي'],['writer','لوحة الكاتب'],...(admin()?[['admin','لوحة الإدارة']]:[])]:[['login','تسجيل الدخول'],['signup','إنشاء حساب']])];
+ nav.innerHTML=options.map(([p,label])=>`<a ${path===p?'aria-current="page"':''} href="#/${p}">${label}</a>`).join('')+(user?button('خروج','id="logout"'):'');
+ on('logout','click',e=>withButton(e.currentTarget,async()=>{await auth.signOut();setRoute('');}));
+};
+function loginView(signup=false){
+ if(user){view(panel('أنت مسجّل دخول',`<p>${escape(apiName())}</p><div class="tools">${link('account','حسابي','btn')}${admin()?link('admin','لوحة الإدارة','btn alt'):''}</div>`));return;}
+ view(panel(signup?'إنشاء حساب':'تسجيل الدخول',`<p class="muted">${signup?'الحساب الجديد يبدأ ككاتب مستني الموافقة.':'استخدم بريدك أو اختر حساب Google.'}</p>${note}<div class="tools">${button('المتابعة بحساب Google','id="google"')}${button('المتابعة بحساب GitHub','class="alt" id="github"')}</div><hr><form id="authForm">${signup?'<label>الاسم<input id="name" required minlength="3" maxlength="80" autocomplete="name"></label>':''}<label>البريد الإلكتروني<input type="email" id="email" required autocomplete="email"></label><label>كلمة المرور<input id="password" type="password" ${signup?'minlength="8" maxlength="128" autocomplete="new-password"':'autocomplete="current-password"'} required></label>${signup?'<label>تأكيد كلمة المرور<input id="again" type="password" required autocomplete="new-password"></label>':''}<div class="tools"><button type="submit">${signup?'إنشاء حساب':'دخول'}</button>${signup?link('login','عندي حساب'):button('نسيت كلمة المرور؟','id="reset" class="alt"')}${signup?'':link('signup','إنشاء حساب')}</div></form>`));
+ const social=(button,provider)=>withButton(button,async()=>{msg('اختَر حسابك لإكمال الدخول…');await auth.signInWithPopup(provider);});
+ on('google','click',e=>social(e.currentTarget,new firebase.auth.GoogleAuthProvider()));
+ on('github','click',e=>social(e.currentTarget,new firebase.auth.GithubAuthProvider()));
+ on('authForm','submit',e=>{e.preventDefault();const f=e.currentTarget;withButton(f.querySelector('button[type=submit]'),async()=>{const email=$('email').value.trim(),pass=$('password').value;if(!signup){await auth.signInWithEmailAndPassword(email,pass);return;}const name=$('name').value.trim();if(name.length<3||pass!==$('again').value||!/[A-Za-z]/.test(pass)||!/\d/.test(pass)){msg('اكتب اسمًا صحيحًا وكلمة مرور مطابقة: ٨ أحرف على الأقل وفيها حرف ورقم.',true);return;}const c=await auth.createUserWithEmailAndPassword(email,pass);try{await c.user.updateProfile({displayName:name});await c.user.sendEmailVerification();}catch{}});});
+ on('reset','click',e=>withButton(e.currentTarget,async()=>{const field=$('email');if(!field.value.trim()||!field.checkValidity()){field.focus();msg('اكتب بريدك الإلكتروني بشكل صحيح الأول.',true);return;}try{await auth.sendPasswordResetEmail(field.value.trim(),{url:location.origin+location.pathname});}catch(err){if(err?.code!=='auth/user-not-found')throw err;}msg('لو البريد ده مسجّل، هيوصلك رابط إعادة التعيين. راجع الوارد والبريد غير المرغوب فيه.');}));
+}
+async function loadMember(u,sequence){
+ const ref=db.collection(memberCollection).doc(u.uid);
+ try{const snap=await ref.get({source:'server'});if(sequence!==generation)return;if(snap.exists)member=snap.data();else{const doc={uid:u.uid,name:(u.displayName||u.email?.split('@')[0]||'كاتب').slice(0,80),email:u.email||'',role:'writer',status:'pending',createdAt:timestamp()};await ref.set(doc);if(sequence!==generation)return;member=doc;}memberState='ready';}
+ catch{if(sequence!==generation)return;memberState='error';}
+ const path=authRoute().path;if(['login','signup'].includes(path)){const target=returnTo||'account';returnTo='';setRoute(target);}else render();
+}
+function card(a){const img=href(a.image);return `<article class="card">${img?`<img src="${escape(img)}" loading="lazy" alt="">`:''}<div class="inner"><div class="meta"><span class="tag">${a.sourceUrl?'من مدونة ملعب الكورة':'مقالات الأعضاء'}</span>${escape(date(a.publishedAt||a.createdAt))}</div><h2>${link('article/'+a.id,a.title||'مقال')}</h2><p>${escape(String(a.body||'').replace(/\s+/g,' ').slice(0,150))}${String(a.body||'').length>150?'…':''}</p></div></article>`;}
+async function feed(t){
+ loading();const s=await db.collection(articleCollection).where('status','==','published').get({source:'server'});if(t!==screen)return;
+ const items=snapshotRows(s).sort(recent);
+ view(`<div class="intro"><h1>أخبار ملعب الكورة</h1><p>أخبار المدونة ومقالات الأعضاء في قائمة واحدة.</p></div>${items.length?`<div class="grid">${items.map(card).join('')}</div>`:'<p>مفيش مقالات منشورة دلوقتي.</p>'}`);
+}
+async function article(t,id){
+ if(!id){view(panel('المقال مش موجود',link('','كل الأخبار')));return;}
+ loading();const s=await db.collection(articleCollection).doc(id).get({source:'server'});if(t!==screen)return;
+ if(!s.exists){view(panel('المقال مش موجود',link('','كل الأخبار')));return;}
+ const a=s.data();if(a.status!=='published'&&!admin()&&a.authorId!==user?.uid){view(panel('المقال لسه مش منشور',link('','كل الأخبار')));return;}
+ const img=href(a.image),source=href(a.sourceUrl);const body=String(a.body||'').split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${escape(p)}</p>`).join('');
+ view(`<article class="panel story"><div class="meta">${link('','كل الأخبار')} · ${escape(a.category||'كرة قدم')} · ${escape(date(a.publishedAt||a.createdAt))}</div><h1>${escape(a.title)}</h1><div class="meta">${escape(a.authorName||'ملعب الكورة')}${a.status!=='published'?' · '+escape(states[a.status]||a.status):''}</div>${img?`<img class="cover" src="${escape(img)}" alt="">`:''}<div class="body">${body}</div>${source?`<p><a href="${escape(source)}" rel="noopener">المقال الأصلي على المدونة</a></p>`:''}</article>`);
+}
+function account(){view(panel('حسابي',`<p>${escape(apiName())}</p><p>${escape(user.email||'')}</p><p><span class="tag">${escape(roleNames[member?.role]||'كاتب')}</span><span class="tag">${escape(states[member?.status]||'مستني الموافقة')}</span></p><div class="tools">${link('writer','لوحة الكاتب','btn')}${admin()?link('admin','لوحة الإدارة','btn alt'):''}</div>`));}
+async function writer(t){
+ const can=approved();view(panel('لوحة الكاتب',`<p class="muted">${can?'مقالك بيروح للمراجعة قبل ما يظهر للزوار.':member?.status==='suspended'?'الحساب موقوف. تواصل مع إدارة الموقع.':'حسابك مستني موافقة الأدمن قبل إرسال مقالات.'}</p>${note}${can?`<form id="articleForm"><label>العنوان<input id="title" required minlength="8" maxlength="160"></label><label>القسم<select id="category">${cats.map(c=>`<option>${escape(c)}</option>`).join('')}</select></label><label>رابط صورة HTTPS (اختياري)<input id="image" type="url"></label><label>نص المقال<textarea id="content" required minlength="80" maxlength="60000"></textarea></label><div class="tools"><button type="submit">إرسال للمراجعة</button></div></form>`:''}<h2 style="margin-top:22px">مقالاتي</h2><div id="mine" role="status">جارٍ التحميل…</div>`));
+ async function mine(){try{const s=await db.collection(articleCollection).where('authorId','==',user.uid).get({source:'server'});if(t!==screen||!$('mine'))return;$('mine').innerHTML=snapshotRows(s).sort(recent).map(a=>`<div class="item">${link('article/'+a.id,a.title||'مقال')} <span class="tag">${escape(states[a.status]||a.status)}</span></div>`).join('')||'لسه مفيش مقالات.';}catch(e){if(t===screen&&$('mine'))$('mine').textContent=fail(e);}}
+ on('articleForm','submit',e=>{e.preventDefault();const f=e.currentTarget;withButton(f.querySelector('button'),async()=>{const title=$('title').value.trim(),body=$('content').value.trim(),rawImage=$('image').value.trim(),image=href(rawImage);if(title.length<8||body.length<80||rawImage&&!image){msg('راجع العنوان ونص المقال. رابط الصورة، لو موجود، لازم يبدأ بـ https.',true);return;}const ref=await db.collection(articleCollection).add({title,body,category:$('category').value,image,authorId:user.uid,authorName:apiName(),status:'pending',createdAt:timestamp(),updatedAt:timestamp()});const checked=await ref.get({source:'server'});if(checked.data()?.status!=='pending')throw Error('not confirmed');f.reset();msg('تم إرسال المقال للمراجعة.');await mine();});});
+ await mine();
+}
+async function manage(t){
+ if(!admin()){view(panel('لوحة الإدارة','<p>الصفحة متاحة للأدمن والمحررين أصحاب الحسابات النشطة.</p>'));return;}
+ if(adminTab==='members'&&!isOwnerAdmin())adminTab='pending';
+ view(panel('لوحة الإدارة',`${note}<div class="tools">${button('مقالات للمراجعة','id="pendingTab" class="alt"')}${button('المقالات المنشورة','id="publishedTab" class="alt"')}${isOwnerAdmin()?button('الأعضاء','id="membersTab" class="alt"'):''}</div><div id="queue" style="margin-top:12px" role="status">جارٍ التحميل…</div>`));
+ const switchTab=k=>{adminTab=k;render();};
+ on('pendingTab','click',()=>switchTab('pending'));on('publishedTab','click',()=>switchTab('published'));on('membersTab','click',()=>switchTab('members'));
+ async function queue(){
+ const k=adminTab, el=$('queue');if(!el)return;
+ const col=db.collection(k==='members'?memberCollection:articleCollection);
+ const s=await (k==='members'?col:col.where('status','==',k)).get({source:'server'});if(t!==screen||k!==adminTab)return;
+ const rows=snapshotRows(s).sort(recent);
+ el.innerHTML=rows.map(a=>k==='members'?`<div class="item"><h3>${escape(a.name||'عضو')}</h3><p class="meta">${escape(a.email||'')} · ${escape(roleNames[a.role]||'كاتب')} · ${escape(states[a.status]||a.status)}</p>${a.status==='pending'?button('تفعيل الكاتب',`data-activate="${escape(a.id)}"`):''}</div>`:`<div class="item"><h3>${link('article/'+a.id,a.title||'مقال')}</h3><p class="meta">${escape(a.authorName||'')} · ${escape(a.category||'')} · ${escape(date(a.createdAt||a.publishedAt))}</p>${k==='pending'?`<div class="tools">${button('نشر',`data-action="published" data-id="${escape(a.id)}"`)}${button('رفض','class="alt" data-action="rejected" data-id="'+escape(a.id)+'"')}</div>`:''}</div>`).join('')||'مفيش عناصر هنا دلوقتي.';
+ el.querySelectorAll('[data-activate]').forEach(b=>b.onclick=()=>withButton(b,async()=>{const doc=col.doc(b.dataset.activate);await doc.update({status:'active'});const v=(await doc.get({source:'server'})).data();if(v?.status!=='active')throw Error('not confirmed');msg('تم تفعيل الكاتب.');await queue();}));
+ el.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>withButton(b,async()=>{const status=b.dataset.action,doc=col.doc(b.dataset.id);if(!window.confirm(status==='published'?'هننشر المقال لكل الزوار. تأكيد؟':'هنرفض المقال؛ مش هيظهر للزوار. تأكيد؟'))return;const upd={status,updatedAt:timestamp()};if(status==='published')upd.publishedAt=timestamp();await doc.update(upd);const saved=(await doc.get({source:'server'})).data();if(saved?.status!==status)throw Error('not confirmed');msg(status==='published'?'تم نشر المقال للزوار.':'تم رفض المقال.');await queue();}));
+ }
+ await queue();
+}
+async function render(){
+ const t=++screen,{path,id}=authRoute();updateNav();
+ try{
+ if(!authKnown&&path!==''){loading();return;}
+ if(!path)return await feed(t);
+ if(path==='article')return await article(t,id);
+ if(path==='login'||path==='signup')return loginView(path==='signup');
+ if(!['account','writer','admin'].includes(path)){view(panel('الصفحة مش موجودة',link('','كل الأخبار')));return;}
+ if(!user){view(panel(path==='admin'?'دخول لوحة الإدارة':'سجّل الدخول',`<p>${path==='admin'?'لو أنت الأدمن، اختَر حساب Google المرتبط بصلاحية الإدارة.':'سجّل الدخول عشان تفتح حسابك ولوحة الكاتب.'}</p><div class="tools">${button('متابعة لتسجيل الدخول','id="continue"')}${path!=='admin'?link('signup','إنشاء حساب'):''}</div>${note}`));on('continue','click',()=>{returnTo=path;setRoute('login');});return;}
+ if(memberState==='loading'){loading();return;}
+ if(memberState==='error'){view(panel('تعذّر تحميل عضويتك',`<p>حسابك سجّل الدخول، لكن بيانات العضوية ما اتحمّلتش.</p>${button('جرّب تاني','id="retry"')}`));on('retry','click',()=>{memberState='loading';render();loadMember(user,++generation);});return;}
+ if(path==='account')return account();
+ if(path==='writer')return await writer(t);
+ if(path==='admin')return await manage(t);
+ }catch(e){if(t===screen){const n=$('note');if(n){msg(fail(e),true);if($('queue'))$('queue').textContent='';}else{view(panel('تعذّر تحميل الصفحة',`<p>${escape(fail(e))}</p>${button('جرّب تاني','id="retry"')}`));on('retry','click',render);}}}
+}
+try{
+ firebase.initializeApp(cfg);auth=firebase.auth();db=firebase.firestore();db.settings({experimentalForceLongPolling:true,experimentalAutoDetectLongPolling:false});auth.languageCode='ar';
+ window.addEventListener('hashchange',render);
+ auth.onAuthStateChanged(u=>{const seq=++generation;const wasKnown=authKnown;authKnown=true;user=u;member=null;memberState=u?'loading':'ready';if(!wasKnown&&authRoute().path===''&&screen){updateNav();}else render();if(u)loadMember(u,seq);},()=>view(panel('تعذّر تسجيل الدخول','<p>خدمة الدخول مش متاحة دلوقتي.</p>')));
+ render();
+}catch{view(panel('تعذّر تشغيل ملعب الكورة','<p>اتأكد من اتصالك بالإنترنت وحاول تفتح الصفحة من جديد.</p>'));}
+</script></body></html>
