@@ -1,1 +1,9 @@
-{"schema":1,"versionCode":11,"versionName":"2.0","apk_url":"https://mal3ab-app.surge.sh/mal3ab-alkora-2.0.apk","bytes":6735340,"sha256":"7748f4a05701f9b5fa73e968e03e56599f6b02eb25fc211857823450af4d3ca3","notes":"تنبيهات المباريات واختيار الفرق، وتسجيل الدخول بالإيميل، والتحديثات الجديدة من داخل التطبيق."}
+{
+  "schema": 1,
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apk_url": "https://mal3ab-app.surge.sh/mal3ab-alkora-2.1.apk",
+  "bytes": 6740225,
+  "sha256": "628bdee2ad89637da09d87b0eaa4529d29d15d6f20f7f643a5b0cdeb8bc0fb19",
+  "notes": "القنوات الناقلة في كروت المباريات بتوقيت القاهرة، مع مصدر البث لكل مباراة متاحة."
+}
