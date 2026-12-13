@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "versionCode": 6,
+  "versionName": "2.0.0-beta2",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-2.0.0-beta2.apk",
+  "bytes": 6782099,
+  "sha256": "c92cb25ac4b1e65e6323cda89b027aa83b59913c67596e96b7be7e8256c0f0d6",
+  "notes": "beta2: local reminder 30 min before, status notifications, in-app updater, booking notifications doc"
+}
