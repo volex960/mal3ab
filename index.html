@@ -821,6 +821,7 @@ header.site nav.main .ic{width:16px!important;height:16px!important}
   document.addEventListener('pointerdown',function once(){ chime(); document.removeEventListener('pointerdown',once); },{once:true});
 
   var ART='<svg class="pitchart" viewBox="0 0 800 400" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="2"><rect x="40" y="30" width="720" height="340" rx="10"/><line x1="400" y1="30" x2="400" y2="370"/><circle cx="400" cy="200" r="70"/><rect x="40" y="120" width="90" height="160"/><rect x="670" y="120" width="90" height="160"/></g><circle cx="640" cy="300" r="44" fill="#ffffff" fill-opacity=".9"/><path d="M640 260l17 12-6 21h-22l-6-21z" fill="#0b1220"/></svg>';
+function firstImgOf(e){var c=(e.content&&e.content.$t)||(e.summary&&e.summary.$t)||"";var m=c.match(/<img[^>]+src=["']([^"']+)["']/i);return m?m[1]:"";}
   function linkOf(e){ var u=''; (e.link||[]).forEach(function(l){ if(l.rel==='alternate') u=l.href; }); return u; }
   function dateOf(e){ try{ var d=new Date(e.published.$t); return 'كرة القدم · '+d.getDate()+' '+months[d.getMonth()]+' '+d.getFullYear(); }catch(x){ return 'كرة القدم'; } }
 
@@ -857,7 +858,7 @@ header.site nav.main .ic{width:16px!important;height:16px!important}
     }
     var pop=$('sidePopular');
     if(pop && entries.length){
-      pop.innerHTML='<ul>'+entries.slice(0,6).map(function(e){ var pim = e.media$thumbnail ? e.media$thumbnail.url.replace(/\/s72-c\//,'/s160/') : ''; return '<li><a class="pop" href="'+linkOf(e)+'">'+(pim?'<img src="'+pim+'" alt="" loading="lazy"/>':'<span class="ph"></span>')+'<span>'+e.title.$t+'</span></a></li>'; }).join('')+'</ul>';
+      pop.innerHTML='<ul>'+entries.slice(0,6).map(function(e){ var pim = e.media$thumbnail ? e.media$thumbnail.url.replace(/\/s72-c\//,'/s160/') : firstImgOf(e); return '<li><a class="pop" href="'+linkOf(e)+'">'+(pim?'<img src="'+pim+'" alt="" loading="lazy"/>':'<span class="ph"></span>')+'<span>'+e.title.$t+'</span></a></li>'; }).join('')+'</ul>';
     }
   }
 
@@ -1046,7 +1047,7 @@ header.site nav.main .ic{width:16px!important;height:16px!important}
  function linkOf(e){var i;for(i=0;i<(e.link||[]).length;i++){if(e.link[i].rel==="alternate")return e.link[i].href;}return "";}
  function card(e){
   var link=linkOf(e), title=(e.title&&e.title.$t)||"", lab=(e.category&&e.category[0]&&e.category[0].term)||"أخبار";
-  var thumb=(e.media$thumbnail&&e.media$thumbnail.url)?e.media$thumbnail.url.replace(/\/s72-c\//,"/s640/"):"";
+  var thumb=(e.media$thumbnail&&e.media$thumbnail.url)?e.media$thumbnail.url.replace(/\/s72-c\//,"/s640/"):firstImgOf(e);
   var ds=""; try{ds=new Date(e.published.$t).toLocaleDateString("ar-EG",{day:"numeric",month:"long",year:"numeric"});}catch(x){ds="";}
   var art=document.createElement("article"); art.className="mk-card"; art.setAttribute("data-fresh","1");
   var a=document.createElement("a"); a.className="mk-thumb art"; a.href=link;
