@@ -1,0 +1,33 @@
+{
+  "name": "المستر - El Master",
+  "short_name": "المستر",
+  "description": "حلاقة رجالي — كفر الزيات. احجز معادك واختار القصة والسعر.",
+  "start_url": "https://almasterbarber.blogspot.com/#/",
+  "scope": "https://almasterbarber.blogspot.com/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0b0d",
+  "theme_color": "#0b0b0d",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
