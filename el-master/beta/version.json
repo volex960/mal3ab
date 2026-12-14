@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 8,
-  "versionName": "2.0.0-beta4",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-2.0.0-beta4.apk",
-  "bytes": 7371462,
-  "sha256": "f55732d631aaede9211ac0eef1ed9daa7600bd2faaaebf7886d14608c517d1e7",
-  "notes": "beta4: appointment reminder (reminders channel, 30 min before, dedupe, tap opens bookings)"
+  "versionCode": 9,
+  "versionName": "2.0.0-beta5",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-2.0.0-beta5.apk",
+  "bytes": 7375558,
+  "sha256": "26150c3cf6c55da895d96ce5a44e1d95744487ac41b833132348be4d71c00404",
+  "notes": "beta5: in-app download with progress and hash check, one-tap Android installer"
 }
