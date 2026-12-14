@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 17,
-  "versionName": "2.2-beta5",
-  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta5.apk",
-  "bytes": 6750884,
-  "sha256": "5bf3a344416507d19e7516c56f49bb949fc9eabfb1f9d36c81e489c6ed9dd6f0",
-  "notes": "beta5: categories screen with an image per section"
+  "versionCode": 18,
+  "versionName": "2.2-beta6",
+  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta6.apk",
+  "bytes": 6750596,
+  "sha256": "d5146c4de33d7b685d6aef5b27539f9bd29e2ebd43787e26f59a4ee4baad7bda",
+  "notes": "beta6: match topic subscriptions fixed (soon/five/now), categories screen"
 }
