@@ -69,12 +69,13 @@ def due_alerts(games, now_ms):
         title = f"{home} × {away}"
         group = g.get("statusGroup")
         delta = start - now_ms
+        minutes = max(0, round(delta / 60000))
         if 0 < delta <= 3600_000:
-            out.append((f"soon-{gid}-{start}", "mal3ab_soon", "بعد ساعة", title))
+            out.append((f"soon-{gid}-{start}", "mal3ab_soon", title, f"بعد {minutes} دقيقة"))
         if 0 < delta <= 300_000:
-            out.append((f"five-{gid}-{start}", "mal3ab_five", "بعد ٥ دقايق", title))
+            out.append((f"five-{gid}-{start}", "mal3ab_five", title, f"بعد {minutes} دقيقة"))
         if -300_000 < delta <= 0:
-            out.append((f"now-{gid}-{start}", "mal3ab_now", "ابتدى الآن", title))
+            out.append((f"now-{gid}-{start}", "mal3ab_now", title, "ابتدى الآن"))
         if group == 3:
             hs = (g.get("homeCompetitor") or {}).get("score")
             as_ = (g.get("awayCompetitor") or {}).get("score")
