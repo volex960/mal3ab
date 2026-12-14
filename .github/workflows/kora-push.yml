@@ -1,0 +1,30 @@
+name: Kora match pushes
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-auth requests
+      - name: Send due match alerts
+        env:
+          FCM_SERVICE_ACCOUNT: ${{ secrets.FCM_SERVICE_ACCOUNT }}
+          FB_PROJECT: mal3ab-alkora
+        run: python sync/push.py
+      - name: Keep the sent-state
+        run: |
+          if [ -n "$(git status --porcelain sync/push_state.json)" ]; then
+            git config user.name "kora-push-bot"
+            git config user.email "actions@github.com"
+            git add sync/push_state.json
+            git commit -m "Update push state"
+            git push
+          fi
