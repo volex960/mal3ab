@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 13,
-  "versionName": "2.2-beta1",
-  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta1.apk",
-  "bytes": 6739516,
-  "sha256": "c329491c1afbc6221281bf6fe1a95ed3a2f519b02263107922a2fa2afc2fd4bb",
-  "notes": "beta: browser update page, install-packages permission removed"
+  "versionCode": 14,
+  "versionName": "2.2-beta2",
+  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta2.apk",
+  "bytes": 6742121,
+  "sha256": "6e512843f8e3597dd11790392f3e41eab176d6612022ad5f6135e050fc11577a",
+  "notes": "beta2: image fallbacks for news and matches"
 }
