@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.0.8",
-  "version_code": 33,
-  "versionName": "1.0.8",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.8.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.8.apk",
-  "bytes": 8088590,
-  "sha256": "c4d066b74be8ca95c3cf4981f617bfef3ef8c2928b3f83f3a9539d5ebcaff549",
-  "notes": "شاشة الفتح بقت «المستر» + قسم «عن التطبيق» فيه اسم التطبيق والنسخة و«تصميم وتطوير VIZORA MARKETING»"
+  "latest_version": "1.0.9",
+  "version_code": 34,
+  "versionName": "1.0.9",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.9.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.9.apk",
+  "bytes": 7974070,
+  "sha256": "f08624506593b7d47424e8a6e614aab40cda8786831c7bfb9055d88370541732",
+  "notes": "سبينر مخصص في شاشة الفتح (حلقة رفيعة ناقصة جزء بتلف بسرعة ثابتة) + «المستر» + قسم «عن التطبيق»"
 }
