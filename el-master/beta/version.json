@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.0.5",
-  "version_code": 30,
-  "versionName": "1.0.5",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.5.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.5.apk",
-  "bytes": 7971706,
-  "sha256": "5bc5736042d58f2d4e7d6eee886b4358bee38688137ba84e663d49d466e47528",
-  "notes": "شاشة فتح: Waslha + دائرة تحميل برتقالية"
+  "latest_version": "1.0.6",
+  "version_code": 31,
+  "versionName": "1.0.6",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.6.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.6.apk",
+  "bytes": 8087621,
+  "sha256": "39caa85e1c17d5d64baeb236210cbf434bd5f982ea56fe92c6b31aa4f71dca34",
+  "notes": "شريط تحديث ذهبي بعرض الشاشة أعلى كل الشاشات الرئيسية + زرار «حدّث دلوقتي»"
 }
