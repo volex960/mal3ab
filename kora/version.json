@@ -1,9 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 20,
-  "versionName": "2.2-beta8",
-  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta8.apk",
-  "bytes": 6752812,
-  "sha256": "2126bd2f2c7575110a87f40fa1d9c9a4686d06f0c0cc01f7651e1a50164b65ef",
-  "notes": "beta8: centered about card with VIZORA credit and copyright line"
+  "versionCode": 21,
+  "versionName": "2.2-beta9",
+  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta9.apk",
+  "bytes": 6752492,
+  "sha256": "530fb5e4075e189fa771ab371fdc55e3a940bba425c32f23d86c85c8de450e13",
+  "notes": "تذكير قبل الماتش بيوم + قبلها بساعة + وقت البداية، وكارت «عن التطبيق» في النص",
+  "url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta9.apk"
 }
