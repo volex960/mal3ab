@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.3.13",
-  "version_code": 23,
-  "versionName": "1.3.13",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.13.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.13.apk",
-  "bytes": 8070611,
-  "sha256": "d8c34ff7878e1c3816ede792a4f66878b8280ca7c364fd86fca4166bec0f1512",
-  "notes": "مسح المحادثات للإدارة فقط + زرار تفعيل الإشعارات لكل الأدوار"
+  "latest_version": "1.3.14",
+  "version_code": 24,
+  "versionName": "1.3.14",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.14.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.14.apk",
+  "bytes": 7965434,
+  "sha256": "4c21b852e15a25bc7894ed339b189014fdf35c4d1105c4c6a63ce0a8efd39db7",
+  "notes": "إشعار نظام لما تنزل نسخة جديدة، بيفتح شاشة التحديث، مرة واحدة لكل نسخة"
 }
