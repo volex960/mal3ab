@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.3.9",
-  "version_code": 19,
-  "versionName": "1.3.9",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.9.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.9.apk",
-  "bytes": 7560588,
-  "sha256": "2310e311c235d58412a12b2d6ee37dee7d886ef0e5362333c11f0fd3f409c6e1",
-  "notes": "إشعارات محلية قبل الموعد بساعة وقبل ١٥ دقيقة (للعميل والعامل) + شاشة «الدور» للعامل + إصلاح قراءة الشات وإرسال الرسايل"
+  "latest_version": "1.3.10",
+  "version_code": 20,
+  "versionName": "1.3.10",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.10.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.10.apk",
+  "bytes": 7660140,
+  "sha256": "9acde61c8d1712e946204b89bfd22e19d449406700aaf66f337fe3062e0f07e1",
+  "notes": "تحديث جوه التطبيق نفسه: تنزيل بـ DownloadManager مع نسبة تقدّم، وتثبيت مباشر بعد التحميل"
 }
