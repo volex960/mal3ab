@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "versionCode": 19,
-  "versionName": "2.2-beta7",
-  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta7.apk",
-  "bytes": 6751476,
-  "sha256": "6db91e5ed6f2c39a0d7925338cfc9f8020d9d919af85ccc53e2af456490311ad",
-  "notes": "beta7: category card image fix"
+  "versionCode": 20,
+  "versionName": "2.2-beta8",
+  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta8.apk",
+  "bytes": 6752812,
+  "sha256": "2126bd2f2c7575110a87f40fa1d9c9a4686d06f0c0cc01f7651e1a50164b65ef",
+  "notes": "beta8: centered about card with VIZORA credit and copyright line"
 }
