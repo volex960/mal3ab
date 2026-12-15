@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.0.2",
-  "version_code": 27,
-  "versionName": "1.0.2",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.2.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.2.apk",
-  "bytes": 7970242,
-  "sha256": "df9bd9a7ef13cb5a7a975fd6bb3ff6c3d59c9b6cc08f9b4121f761b11aab1088",
-  "notes": "شاشة تغيير كلمة السر جوه التطبيق"
+  "latest_version": "1.0.3",
+  "version_code": 28,
+  "versionName": "1.0.3",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.3.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.3.apk",
+  "bytes": 7970254,
+  "sha256": "a4ac2d37106ba07b4310a85df5a14360f9d1e991b4aeb7defdca9c64f9ae36d4",
+  "notes": "شاشة التحديث تظهر مرة واحدة لكل نسخة حتى لو الإشعارات مقفولة"
 }
