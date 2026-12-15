@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.3.10",
-  "version_code": 20,
-  "versionName": "1.3.10",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.10.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.10.apk",
-  "bytes": 7660140,
-  "sha256": "9acde61c8d1712e946204b89bfd22e19d449406700aaf66f337fe3062e0f07e1",
-  "notes": "تحديث جوه التطبيق نفسه: تنزيل بـ DownloadManager مع نسبة تقدّم، وتثبيت مباشر بعد التحميل"
+  "latest_version": "1.3.12",
+  "version_code": 22,
+  "versionName": "1.3.12",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.12.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.12.apk",
+  "bytes": 7960550,
+  "sha256": "78b85346551db7e0647ca04b1b6ac06baba4beb716d4291819e45f48830a5291",
+  "notes": "تاب الإشعارات للأدمن بقى فيه بيانات فعلية + زرار «جرّب الإشعار» + آخر مزامنة ظاهرة"
 }
