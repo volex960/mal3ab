@@ -1,9 +1,11 @@
 {
   "schema": 1,
-  "versionCode": 9,
-  "versionName": "2.0.0-beta5",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-2.0.0-beta5.apk",
-  "bytes": 7375558,
-  "sha256": "26150c3cf6c55da895d96ce5a44e1d95744487ac41b833132348be4d71c00404",
-  "notes": "beta5: in-app download with progress and hash check, one-tap Android installer"
+  "latest_version": "1.0.10",
+  "version_code": 35,
+  "versionName": "1.0.10",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.10.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.10.apk",
+  "bytes": 8090839,
+  "sha256": "56738fc910241d759daaacdc3048367dfbc44cedda3e63e152e4486e4deaa698",
+  "notes": "سبينر بيلف من ساعة الجهاز (مش ValueAnimator) + كارت «عن التطبيق» كله في النص + سطر الحقوق © 2026"
 }
