@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.3.5",
-  "version_code": 15,
-  "versionName": "1.3.5",
-  "apk_url": "https://github.com/volex960/apps/releases/download/v1.3.5/el-master-1.3.5.apk",
-  "url": "https://github.com/volex960/apps/releases/download/v1.3.5/el-master-1.3.5.apk",
-  "bytes": 7581417,
-  "sha256": "35e58f92ac18f3f2bb2f248adc72989fe313575528bbe131a7f34a2676b2933e",
-  "notes": "لوحة تحكم native كاملة + ترتيب الشريط RTL + فحص تحديث"
+  "latest_version": "1.3.6",
+  "version_code": 16,
+  "versionName": "1.3.6",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.6.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.6.apk",
+  "bytes": 7625589,
+  "sha256": "38d9b8ecab63b7702efadc9ae71b0108cb7f199d7bdc91f72efbf6228d1d99d2",
+  "notes": "تصدير وطباعة + تقرير مبيعات بالرسم + رفع صور وفيديو من الموبايل + واتساب + إظهار الرقم ونسخة التطبيق"
 }
