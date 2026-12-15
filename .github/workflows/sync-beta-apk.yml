@@ -1,0 +1,31 @@
+name: sync-beta-apk
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version number like 1.3.6'
+        required: true
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download release APK into beta folder
+        run: |
+          set -e
+          V="${{ inputs.version }}"
+          mkdir -p el-master/beta
+          curl -fsSL -o "el-master/beta/el-master-${V}.apk" "https://github.com/volex960/apps/releases/download/v${V}/el-master-${V}.apk"
+          ls -l "el-master/beta/el-master-${V}.apk"
+          sha256sum "el-master/beta/el-master-${V}.apk"
+      - name: Commit and push
+        run: |
+          set -e
+          V="${{ inputs.version }}"
+          git config user.name "apk-sync"
+          git config user.email "apk-sync@users.noreply.github.com"
+          git add "el-master/beta/el-master-${V}.apk"
+          git commit -m "Sync beta APK ${V}"
+          git push
