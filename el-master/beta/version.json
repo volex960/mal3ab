@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.0.9",
-  "version_code": 34,
-  "versionName": "1.0.9",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.9.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.9.apk",
-  "bytes": 7974070,
-  "sha256": "f08624506593b7d47424e8a6e614aab40cda8786831c7bfb9055d88370541732",
-  "notes": "سبينر مخصص في شاشة الفتح (حلقة رفيعة ناقصة جزء بتلف بسرعة ثابتة) + «المستر» + قسم «عن التطبيق»"
+  "latest_version": "1.0.10",
+  "version_code": 35,
+  "versionName": "1.0.10",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.10.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.10.apk",
+  "bytes": 8090839,
+  "sha256": "56738fc910241d759daaacdc3048367dfbc44cedda3e63e152e4486e4deaa698",
+  "notes": "سبينر بيلف من ساعة الجهاز (مش ValueAnimator) + كارت «عن التطبيق» كله في النص + سطر الحقوق © 2026"
 }
