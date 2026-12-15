@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.3.7",
-  "version_code": 17,
-  "versionName": "1.3.7",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.7.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.7.apk",
-  "bytes": 7552268,
-  "sha256": "3c7d08d556c394250529a540ce61d2bebf185fc0b12350d4e7179d6804034ff1",
-  "notes": "تنظيم الشات: 3 تابات (عملاء/عمال/إدارة) + نوع الطرف في كل محادثة + فلترة حسب الدور"
+  "latest_version": "1.3.8",
+  "version_code": 18,
+  "versionName": "1.3.8",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.8.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.8.apk",
+  "bytes": 7635986,
+  "sha256": "6b52477a9ed501bf98cd9ad4cef2e6112fe773b4a8adc3285fc6e7deb65d2815",
+  "notes": "شاشة الرسايل: تاب رابع «العامل ↔ العميل» للإدارة (قراءة فقط) + إصلاح: العميل يشوف محادثاته هو بس (مع المحل أو مع عامل) ومش شايف شات الإدارة مع العمال"
 }
