@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.0.3",
-  "version_code": 28,
-  "versionName": "1.0.3",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.3.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.3.apk",
-  "bytes": 7970254,
-  "sha256": "a4ac2d37106ba07b4310a85df5a14360f9d1e991b4aeb7defdca9c64f9ae36d4",
-  "notes": "شاشة التحديث تظهر مرة واحدة لكل نسخة حتى لو الإشعارات مقفولة"
+  "latest_version": "1.0.4",
+  "version_code": 29,
+  "versionName": "1.0.4",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.4.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.4.apk",
+  "bytes": 7971018,
+  "sha256": "bec9332495b4cbf6482cf5a1320f664fedfc381b613a4188998787b824684392",
+  "notes": "تغيير الاسم من «حسابي» لكل الأدوار"
 }
