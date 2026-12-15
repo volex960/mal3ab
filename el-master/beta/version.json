@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.3.6",
-  "version_code": 16,
-  "versionName": "1.3.6",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.6.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.6.apk",
-  "bytes": 7625589,
-  "sha256": "38d9b8ecab63b7702efadc9ae71b0108cb7f199d7bdc91f72efbf6228d1d99d2",
-  "notes": "تصدير وطباعة + تقرير مبيعات بالرسم + رفع صور وفيديو من الموبايل + واتساب + إظهار الرقم ونسخة التطبيق"
+  "latest_version": "1.3.7",
+  "version_code": 17,
+  "versionName": "1.3.7",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.7.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.3.7.apk",
+  "bytes": 7552268,
+  "sha256": "3c7d08d556c394250529a540ce61d2bebf185fc0b12350d4e7179d6804034ff1",
+  "notes": "تنظيم الشات: 3 تابات (عملاء/عمال/إدارة) + نوع الطرف في كل محادثة + فلترة حسب الدور"
 }
