@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.0.11",
-  "version_code": 36,
-  "versionName": "1.0.11",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.11.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.11.apk",
-  "bytes": 7977674,
-  "sha256": "903633e82ad946836fe3d61d5601de80f35b99a8aaa73886d267c2ac874fc309",
-  "notes": "إصلاح تبويب الشات: التطبيق بيطلب محادثاتك إنت بس (كان بيطلع «مش قادر أجيب المحادثات: Missing or insufficient permissions») + اسم المطوّر بقى VIZORA Creative Media"
+  "latest_version": "1.0.12",
+  "version_code": 37,
+  "versionName": "1.0.12",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.12.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.12.apk",
+  "bytes": 7980918,
+  "sha256": "93502212f306d7033b8e0e14e975534c846f52a5392413c3af76a5c64355fb8c",
+  "notes": "إصلاح زرار «فعّل الموقع»: إذن الموقع كان ناقص في التطبيق نفسه + كل حالة بقى ليها رسالة واضحة (إذن مرفوض دائم ← زرار إعدادات التطبيق / خدمة الموقع مقفولة ← زرار إعدادات الموقع / مفيش رد في ٢٠ ثانية ← جرّب تاني)"
 }
