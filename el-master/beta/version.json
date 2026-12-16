@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.0.10",
-  "version_code": 35,
-  "versionName": "1.0.10",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.10.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.10.apk",
-  "bytes": 8090839,
-  "sha256": "56738fc910241d759daaacdc3048367dfbc44cedda3e63e152e4486e4deaa698",
-  "notes": "سبينر بيلف من ساعة الجهاز (مش ValueAnimator) + كارت «عن التطبيق» كله في النص + سطر الحقوق © 2026"
+  "latest_version": "1.0.11",
+  "version_code": 36,
+  "versionName": "1.0.11",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.11.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.11.apk",
+  "bytes": 7977674,
+  "sha256": "903633e82ad946836fe3d61d5601de80f35b99a8aaa73886d267c2ac874fc309",
+  "notes": "إصلاح تبويب الشات: التطبيق بيطلب محادثاتك إنت بس (كان بيطلع «مش قادر أجيب المحادثات: Missing or insufficient permissions») + اسم المطوّر بقى VIZORA Creative Media"
 }
