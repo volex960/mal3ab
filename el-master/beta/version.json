@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.0.13",
-  "version_code": 38,
-  "versionName": "1.0.13",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.13.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.13.apk",
-  "bytes": 7983353,
-  "sha256": "30825185a203134838fed402b3a6b88df77e506e408811c9d1505e8d953a5d41",
-  "notes": "لوكيشن مطلوب كل جلسة + الأسعار بتظهر بعد التفعيل بس + خريطة الفرع + لوجو في الإشعار + بيانات الفرعين (إيتاي و كفر الزيات) من صفحة المحل"
+  "latest_version": "1.0.14",
+  "version_code": 39,
+  "versionName": "1.0.14",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.14.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.14.apk",
+  "bytes": 7984461,
+  "sha256": "bbb440ec0c73b395c3119973a46480f847d6fcf7a952eb86dae8b47efb673cd5",
+  "notes": "قسم «شغلنا» في الشاشة الرئيسية (صور المحل نفسها اللي على الموقع) + كل تعديلات 1.0.13"
 }
