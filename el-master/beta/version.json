@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "latest_version": "1.0.12",
-  "version_code": 37,
-  "versionName": "1.0.12",
-  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.12.apk",
-  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.12.apk",
-  "bytes": 7980918,
-  "sha256": "93502212f306d7033b8e0e14e975534c846f52a5392413c3af76a5c64355fb8c",
-  "notes": "إصلاح زرار «فعّل الموقع»: إذن الموقع كان ناقص في التطبيق نفسه + كل حالة بقى ليها رسالة واضحة (إذن مرفوض دائم ← زرار إعدادات التطبيق / خدمة الموقع مقفولة ← زرار إعدادات الموقع / مفيش رد في ٢٠ ثانية ← جرّب تاني)"
+  "latest_version": "1.0.13",
+  "version_code": 38,
+  "versionName": "1.0.13",
+  "apk_url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.13.apk",
+  "url": "https://volex960.github.io/mal3ab/el-master/beta/el-master-1.0.13.apk",
+  "bytes": 7983353,
+  "sha256": "30825185a203134838fed402b3a6b88df77e506e408811c9d1505e8d953a5d41",
+  "notes": "لوكيشن مطلوب كل جلسة + الأسعار بتظهر بعد التفعيل بس + خريطة الفرع + لوجو في الإشعار + بيانات الفرعين (إيتاي و كفر الزيات) من صفحة المحل"
 }
