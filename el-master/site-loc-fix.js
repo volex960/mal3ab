@@ -54,7 +54,11 @@
       '#alfix-hint.bad{color:#f0b3b3}' +
       '#alfix-chip{position:fixed;left:10px;bottom:12px;z-index:99990;display:none;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;' +
         'background:rgba(20,20,26,.92);color:#e8cd8a;border:1px solid rgba(232,205,138,.4);font:12px/1 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;cursor:pointer}' +
-      '#alfix-chip.on{display:inline-flex}';
+      '#alfix-chip.on{display:inline-flex}' +
+      '.alfix-note{display:block;margin:10px 0 6px;padding:7px 12px;border-radius:10px;background:rgba(232,205,138,.10);' +
+        'border:1px solid rgba(232,205,138,.45);color:#e8cd8a;font:600 12.5px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;' +
+        'text-align:center;letter-spacing:0}' +
+      '.alfix-note-price{margin:2px 0 8px}';
     document.head.appendChild(s);
   }
 
@@ -175,7 +179,68 @@
     if (hint && !hint.isConnected) { hint = document.getElementById(ID + '-hint'); }
   }
 
+  var NOTE = 'الأسعار تجريبية — بتتأكد مع المحل قبل الحجز';
+
+  function noteCss(){
+    if (document.getElementById('alfix-note-css')) return;
+    var st = document.createElement('style');
+    st.id = 'alfix-note-css';
+    st.textContent = '.alfix-note{display:block;margin:10px 0 6px;padding:7px 12px;border-radius:10px;' +
+      'background:rgba(232,205,138,.10);border:1px solid rgba(232,205,138,.45);color:#e8cd8a;' +
+      'font:600 12.5px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;text-align:center}' +
+      '.alfix-note-price{margin:2px 0 8px}';
+    (document.head || document.documentElement).appendChild(st);
+  }
+
+  function noteEl(cls){
+    var d = document.createElement('div');
+    d.className = 'alfix-note' + (cls ? ' ' + cls : '');
+    d.textContent = NOTE;
+    d.style.cssText = 'display:block;margin:10px 0 6px;padding:7px 12px;border-radius:10px;' +
+      'background:rgba(232,205,138,.10);border:1px solid rgba(232,205,138,.45);color:#e8cd8a;' +
+      'font:600 12.5px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;text-align:center';
+    if (cls === 'alfix-note-price') d.style.margin = '2px 0 8px';
+    return d;
+  }
+
+  /* السطر يترجع يتزرع بعد كل رسم للصفحة عشان يظهر لكل زائر وفي كل مرة */
+  function decorate(){
+    var view = document.getElementById('view');
+    if (!view) return;
+    noteCss();
+    var heads = view.querySelectorAll('h2');
+    for (var i = 0; i < heads.length; i++) {
+      if (heads[i].textContent.replace(/\s+/g, ' ').trim() === 'قائمة الأسعار') {
+        var head = heads[i].closest('.sec-head') || heads[i].parentElement;
+        if (head && head.parentElement && !head.parentElement.querySelector('.alfix-note-prices')) {
+          head.parentElement.insertBefore(noteEl('alfix-note-prices'), head.nextSibling);
+        }
+        break;
+      }
+    }
+    var rows = view.querySelectorAll('div');
+    for (var j = 0; j < rows.length; j++) {
+      var r = rows[j];
+      if (r.children.length === 2 && r.children[0].tagName === 'SPAN' &&
+          r.children[0].textContent.replace(/\s+/g, ' ').trim() === 'السعر') {
+        var parent = r.parentElement;
+        if (parent && !parent.querySelector('.alfix-note-price')) {
+          parent.insertBefore(noteEl('alfix-note-price'), r);
+        }
+      }
+    }
+  }
+
   function watch(){
+    try{
+      var app = document.getElementById('app');
+      if (app && window.MutationObserver) {
+        var mo = new MutationObserver(function(){ decorate(); });
+        mo.observe(app, { childList: true, subtree: true });
+      }
+    }catch(e){}
+    setInterval(decorate, 1200);
+    decorate();
     setInterval(function(){ ensureMounted(); heal(); }, 900);
     window.addEventListener('hashchange', function(){ setTimeout(heal, 300); });
   }
