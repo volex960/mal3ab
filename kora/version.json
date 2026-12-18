@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "versionCode": 21,
-  "versionName": "2.2-beta9",
-  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta9.apk",
-  "bytes": 6752492,
-  "sha256": "530fb5e4075e189fa771ab371fdc55e3a940bba425c32f23d86c85c8de450e13",
-  "notes": "تذكير قبل الماتش بيوم + قبلها بساعة + وقت البداية، وكارت «عن التطبيق» في النص",
-  "url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta9.apk"
+  "versionCode": 22,
+  "versionName": "2.2-beta10",
+  "apk_url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta10.apk",
+  "bytes": 6752369,
+  "sha256": "936e6c54a6c6b287c4d7f41e63e1d0188e68e1d7354d8d0027c2f09a427946c4",
+  "notes": "كأس الكونفدرالية في جدول المباريات + سقف إنذارات آمن + VIZORA Creative Media في كارت عن التطبيق",
+  "url": "https://volex960.github.io/mal3ab/kora/mal3ab-alkora-2.2-beta10.apk"
 }
