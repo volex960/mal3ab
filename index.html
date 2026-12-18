@@ -604,6 +604,7 @@ header.site nav.main .ic{width:16px!important;height:16px!important}
 <a href='https://mal3ab-alkora.blogspot.com/p/blog-page_128.html?comp=35'>الدوري الفرنسي</a>
 <a href='https://mal3ab-alkora.blogspot.com/p/blog-page_128.html?comp=649'>الدوري السعودي</a>
 <a href='https://mal3ab-alkora.blogspot.com/p/blog-page_128.html?comp=624'>دوري أبطال أفريقيا</a>
+<a href='https://mal3ab-alkora.blogspot.com/p/blog-page_128.html?comp=627'>كأس الكونفدرالية</a>
 </div>
 </div></div>
 <div class='dd'>
@@ -1293,7 +1294,7 @@ function firstImgOf(e){var c=(e.content&&e.content.$t)||(e.summary&&e.summary.$t
  }
  function games(){
   var d=new Date(), f=p2(d.getDate())+"/"+p2(d.getMonth()+1)+"/"+d.getFullYear();
-  var u="https://webws.365scores.com/web/games/?appTypeId=5&langId=27&timezoneName=Africa/Cairo&userCountryId=63&competitions=552,572,7,11,17,25,35,649,624&startDate="+f+"&endDate="+f;
+  var u="https://webws.365scores.com/web/games/?appTypeId=5&langId=27&timezoneName=Africa/Cairo&userCountryId=63&competitions=552,572,7,11,17,25,35,649,624,627&startDate="+f+"&endDate="+f;
   return fetch(u).then(function(r){return r.json();}).then(function(j){return j.games||[];}).catch(function(){return [];});
  }
  function tm(iso){ try{var d=new Date(iso);return p2(d.getHours())+":"+p2(d.getMinutes());}catch(e){return "";} }
@@ -1495,7 +1496,7 @@ function pad(n){return (n<10?'0':'')+n;}
 function fd(x){return pad(x.getDate())+'/'+pad(x.getMonth()+1)+'/'+x.getFullYear();}
 function load(){try{var c=localStorage.getItem(KEY);if(c){var o=JSON.parse(c);if(o&&o.t&&(Date.now()-o.t)<86400000&&o.m){MAP=o.m;return;}}}catch(e){} fetchMap();}
 function fetchMap(){
- var comps='552,572,7,11,17,25,35,649,624';
+ var comps='552,572,7,11,17,25,35,649,624,627';
  var a=new Date(),b=new Date(Date.now()+6*86400000);
  fetch('https://webws.365scores.com/web/games/?appTypeId=5&langId=27&timezoneName=Africa/Cairo&userCountryId=63&competitions='+comps+'&startDate='+fd(a)+'&endDate='+fd(b))
  .then(function(r){return r.json()}).then(function(j){
